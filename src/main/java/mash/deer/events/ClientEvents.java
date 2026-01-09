@@ -12,21 +12,9 @@ import net.minecraftforge.eventbus.api.SubscribeEvent;
 
 @Mod.EventBusSubscriber(modid = Config.MODID, bus = Bus.MOD, value = Dist.CLIENT)
 public final class ClientEvents {
-    // @SubscribeEvent
-    // public static void
-    // registerLayers(EntityRenderersEvent.RegisterLayerDefinitions e) {
-    // e.registerLayerDefinition(DeerModel.LAYER_LOCATION,
-    // DeerModel::createBodyLayer);
-    // }
-
     @SubscribeEvent
     public static void registerRenderers(EntityRenderersEvent.RegisterRenderers e) {
         e.registerEntityRenderer(EntityRegister.DEER_ENTITY.get(), DeerEntityRenderer::new);
         e.registerEntityRenderer(EntityRegister.SLIME_DEER_ENTITY.get(), SlimeDeerEntityRenderer::new);
     }
-
-    // @SubscribeEvent
-    // public static void onClientSetup(FMLClientSetupEvent event) {
-    // EntityRenderers.register(NotDeer.DEER_ENTITY.get(), DeerEntityRenderer::new);
-    // }
 }

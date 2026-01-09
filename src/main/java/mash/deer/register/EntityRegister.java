@@ -25,8 +25,7 @@ public final class EntityRegister {
         public static final RegistryObject<EntityType<SlimeDeer>> SLIME_DEER_ENTITY = ENTITIES.register(
                         SlimeDeer.ENTITY_NAME,
                         () -> EntityType.Builder.<SlimeDeer>of(SlimeDeer::new, MobCategory.MONSTER)
-                                        .fireImmune()
-                                        .sized(1.0f, 1.0f)
+                                        .sized(4.04F, 4.04F)
                                         .build(ResourceLocation
                                                         .fromNamespaceAndPath(Config.MODID, SlimeDeer.ENTITY_NAME)
                                                         .toString()));

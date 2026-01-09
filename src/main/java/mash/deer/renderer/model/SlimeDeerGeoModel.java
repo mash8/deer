@@ -2,7 +2,6 @@ package mash.deer.renderer.model;
 
 import mash.deer.Config;
 import mash.deer.entity.SlimeDeer.SlimeDeer;
-import mash.deer.entity.deer.Deer;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.util.Mth;
 import software.bernie.geckolib.constant.DataTickets;
