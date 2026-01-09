@@ -1,0 +1,10 @@
+{
+    "entity.deer.deer": "Deer",
+    "entity.deer.slime_deer": "Slime Deer",
+    "item.deer.deer_spawn_egg": "Deer Spawn Egg",
+    "item.deer.slime_deer_spawn_egg": "Slime Deer Spawn Egg",
+    "item.deer.venison": "Venison",
+    "item.deer.venison_cooked": "Cooked Venison",
+    "sounds:deer:deer_ambient": "Deer Ambient",
+    "sounds:deer:deer_hurt": "Deer Hurt"
+}

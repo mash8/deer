@@ -1,0 +1,9 @@
+{
+    "type": "minecraft:smelting",
+    "ingredient": {
+        "item": "deer:venison"
+    },
+    "result": "deer:venison_cooked",
+    "experience": 0.4,
+    "cookingtime": 200
+}

@@ -1,0 +1,17 @@
+{
+    "deer_ambient": {
+        "subtitles": "sounds:deer:deer_ambient",
+        "sounds": [
+            "deer:deer_01",
+            "deer:deer_02",
+            "deer:deer_03",
+            "deer:deer_04"
+        ]
+    },
+    "deer_hurt": {
+        "subtitles": "sounds:deer:deer_hurt",
+        "sounds": [
+            "deer:deer_02"
+        ]
+    }
+}

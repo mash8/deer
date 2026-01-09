@@ -1,0 +1,10 @@
+{
+    "type": "forge:add_spawns",
+    "biomes": "#minecraft:allows_surface_slime_spawns",
+    "spawners": {
+        "type": "deer:slime_deer",
+        "weight": 10,
+        "minCount": 1,
+        "maxCount": 3
+    }
+}
